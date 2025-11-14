@@ -1,0 +1,17 @@
+{
+    "name": "brad/collector-repro",
+    "require": {
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Brad\\CollectorRepro\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Brad Miller",
+            "email": "28307684+mad-briller@users.noreply.github.com"
+        }
+    ]
+}

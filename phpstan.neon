@@ -1,0 +1,10 @@
+rules:
+    - Brad\CollectorRepro\Rule
+
+services:
+    - class: Brad\CollectorRepro\Collector
+      tags:
+        - phpstan.collector
+
+parameters:
+  level: 8
